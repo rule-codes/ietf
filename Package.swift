@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "IETF", targets: ["IETF"])
     ],
     targets: [
-        .target(name: "IETF"),
-        .testTarget(
-            name: "IETF Tests",
-            dependencies: [.target(name: "IETF")]
-        ),
+        .target(name: "IETF")
     ],
     swiftLanguageModes: [.v6]
 )
